@@ -4,7 +4,7 @@ A Fabric mod that revises metal progression with iron, gold, and copper piles, a
 
 ## Requirements
 
-- Minecraft 1.21.4
+- Minecraft 1.21.1
 - Fabric Loader
 - Fabric API
 - Java 21 or later
