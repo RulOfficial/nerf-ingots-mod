@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "nerfingotsmod:iron_nugget_pile"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

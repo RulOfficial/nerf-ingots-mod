@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "nerfingotsmod:copper_ingot_pile"
+  },
+  "result": {
+    "id": "minecraft:copper_block"
+  }
+}

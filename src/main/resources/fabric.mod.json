@@ -1,0 +1,27 @@
+{
+	"schemaVersion": 1,
+	"id": "nerfingotsmod",
+	"version": "${version}",
+	"name": "Nerf Ingots Mod",
+	"description": "Adds metal piles and reshapes iron, gold, and copper crafting progression.",
+	"authors": [
+		"Rul"
+	],
+	"contact": {
+		"sources": "https://github.com/RulOfficial/nerf-ingots-mod"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/nerfingotsmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"rul.nerfingotsmod.NerfIngotsMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.4",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

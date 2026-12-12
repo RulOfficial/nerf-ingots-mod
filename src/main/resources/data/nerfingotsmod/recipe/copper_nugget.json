@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "nerfingotsmod:copper_nugget_pile"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

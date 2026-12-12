@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "group": "copper_ingot",
+  "ingredient": {
+    "item": "waxed_copper_block"
+  },
+  "result": {
+    "id": "nerfingotsmod:copper_ingot_pile"
+  }
+}

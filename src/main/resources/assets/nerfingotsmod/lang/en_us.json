@@ -1,0 +1,10 @@
+{
+    "item.nerfingotsmod.iron_ingot_pile": "Iron Ingot Pile",
+    "item.nerfingotsmod.iron_nugget_pile": "Iron Nugget Pile",
+    "item.nerfingotsmod.gold_ingot_pile": "Gold Ingot Pile",
+    "item.nerfingotsmod.gold_nugget_pile": "Gold Nugget Pile",
+    "item.nerfingotsmod.copper_ingot_pile": "Copper Ingot Pile",
+    "item.nerfingotsmod.copper_nugget_pile": "Copper Nugget Pile",
+    "item.nerfingotsmod.copper_nugget": "Copper Nugget",
+    "itemgroup.nerfingotsmod.nerf_ingots_mod_items": "Nerf Ingots Mod Items"
+}

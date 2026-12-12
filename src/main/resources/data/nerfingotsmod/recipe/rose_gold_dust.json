@@ -1,0 +1,37 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "gold_nugget"
+    },
+    {
+      "item": "gold_nugget"
+    },
+    {
+      "item": "gold_nugget"
+    },
+    {
+      "item": "gold_nugget"
+    },
+    {
+      "item": "gold_nugget"
+    },
+    {
+      "item": "gold_nugget"
+    },
+    {
+      "item": "gold_nugget"
+    },
+    {
+      "item": "nerfingotsmod:copper_nugget"
+    },
+    {
+      "item": "nerfingotsmod:copper_nugget"
+    }
+  ],
+  "result": {
+    "id": "mca:rose_gold_dust",
+    "count": 1
+  }
+}

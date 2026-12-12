@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "ingredient": {
+    "item": "nerfingotsmod:gold_ingot_pile"
+  },
+  "result": {
+    "id": "minecraft:gold_block"
+  }
+}

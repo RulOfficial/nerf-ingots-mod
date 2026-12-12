@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "ingredient": {
+    "item": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "nerfingotsmod:gold_nugget_pile"
+  },
+  "experience": 0.7,
+  "cookingtime": 200
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "copper_ingot",
+  "ingredients": [
+    {
+      "item": "nerfingotsmod:copper_nugget_pile"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "nerfingotsmod:copper_nugget"
+  }
+}

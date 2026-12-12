@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/generated",
+    "textures": {
+        "layer0": "nerfingotsmod:item/copper_ingot_pile"
+    }
+}

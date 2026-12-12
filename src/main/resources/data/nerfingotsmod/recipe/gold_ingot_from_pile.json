@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "gold_ingot",
+  "ingredients": [
+    {
+      "item": "nerfingotsmod:gold_ingot_pile"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:gold_ingot"
+  }
+}

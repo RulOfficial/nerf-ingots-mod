@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "iron_ingot",
+  "ingredients": [
+    {
+      "item": "nerfingotsmod:iron_nugget_pile"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "minecraft:iron_nugget"
+  }
+}
